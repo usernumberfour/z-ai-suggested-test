@@ -2,15 +2,15 @@
 
 V2 pipeline (GitHub Actions) - RSS feeds + market endpoints + AI editorial layer (Gemini, when configured).
 
-Generated: 21:05 Melbourne - Coverage window: Sat 28 Nov 20:35 -> Sun 29 Nov 21:05 Melbourne
+Generated: 21:35 Melbourne - Coverage window: Sat 28 Nov 21:05 -> Sun 29 Nov 21:35 Melbourne
 
 ## Melbourne & Victoria
 
+- [Daniel Andrews breaks silence to defend Labor’s legacy after crushing defeat](https://www.theage.com.au/politics/victoria/as-labor-looks-to-rebuild-around-a-new-leader-williams-may-be-the-last-one-standing-20261129-p61i7j.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:34, Sun 29 Nov Melbourne
+- [Marsh, Overton exchange heated words](https://www.theage.com.au/national/marsh-overton-exchange-heated-words-20261129-p61i9j.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:33, Sun 29 Nov Melbourne
+- [Aussie youngster's impressive juggling act](https://www.theage.com.au/national/aussie-youngsters-impressive-juggling-act-20261129-p61i9i.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:13, Sun 29 Nov Melbourne
 - [Ol’ Blue Eyes gets the wobbles](https://www.theage.com.au/national/nsw/ol-blue-eyes-gets-the-wobbles-20261129-p61hrb.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:00, Sun 29 Nov Melbourne
 - [Victorian election 2026 results as it happened: Jess Wilson takes victory lap; Greens eye opposition as Allan, Andrews break silence on Labor wipeout](https://www.theage.com.au/national/victoria/victorian-election-2026-results-live-wilson-takes-victory-lap-labor-faces-greens-challenge-after-electoral-wipeout-20261129-p61i52.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:53, Sun 29 Nov Melbourne
-- [Mike Love, Beach Boys co-founder and vocalist, dies at 85](https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244) - ABC News Melbourne - 20:29, Sun 29 Nov Melbourne
-- [Buckle up folks, we are in for interesting times](https://www.theage.com.au/national/victoria/buckle-up-folks-we-are-in-for-interesting-times-20261129-p61i8j.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:00, Sun 29 Nov Melbourne
-- [Johnson fires up after early wicket](https://www.theage.com.au/national/johnson-fires-up-after-early-wicket-20261129-p61i9d.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 19:44, Sun 29 Nov Melbourne
 
 ## Australia (national)
 
@@ -38,11 +38,11 @@ Generated: 21:05 Melbourne - Coverage window: Sat 28 Nov 20:35 -> Sun 29 Nov 21:
 
 ## India
 
-- [Delimitation Bill Live: DMK firm on delimitation stand, as INDIA bloc leaders reach Chennai to meet Stalin](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece) - The Hindu (National) - 21:01, Sun 29 Nov Melbourne
-- [₹873 crore spent strengthening healthcare in three and a half years: Minister Ajay Dharam Singh](https://www.thehindu.com/news/national/karnataka/873-crore-spent-strengthening-healthcare-in-three-and-a-half-years-minister-ajay-dharam-singh/article71757340.ece) - The Hindu (National) - 21:00, Sun 29 Nov Melbourne
-- [The Thiruparankundram row: the lamp on the hill](https://www.thehindu.com/news/national/tamil-nadu/the-thiruparankundram-row-the-lamp-on-the-hill/article71755563.ece) - The Hindu (National) - 20:54, Sun 29 Nov Melbourne
-- [Telangana pursuing twin track strategy, poised for transformative phase of economic growth: Uttam](https://www.thehindu.com/news/national/telangana/telangana-pursuing-twin-track-strategy-poised-for-transformative-phase-of-economic-growth-uttam/article71757216.ece) - The Hindu (National) - 20:52, Sun 29 Nov Melbourne
-- [The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census](https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece) - The Hindu (National) - 20:51, Sun 29 Nov Melbourne
+- [CM Chandrababu Naidu asks NDA MPs from Andhra to reach Delhi for key Bills](https://www.thehindu.com/news/national/andhra-pradesh/cm-chandrababu-naidu-asks-nda-mps-from-andhra-to-reach-delhi-for-key-bills/article71757330.ece) - The Hindu (National) - 21:24, Sun 29 Nov Melbourne
+- [Delimitation Bill Live: DMK firm on delimitation stand, as INDIA bloc leaders reach Chennai to meet Stalin](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece) - The Hindu (National) - 21:24, Sun 29 Nov Melbourne
+- [The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census](https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece) - The Hindu (National) - 21:19, Sun 29 Nov Melbourne
+- [New fish species found off Chennai coast named after Bay of Bengal](https://www.thehindu.com/sci-tech/energy-and-environment/new-fish-species-found-off-chennai-coast-named-after-bay-of-bengal/article71757274.ece) - The Hindu (National) - 21:17, Sun 29 Nov Melbourne
+- [Houthis warn Saudi ports of retaliation after reported attack on Ras Isa](https://www.business-standard.com/world-news/houthis-warn-saudi-ports-of-retaliation-after-reported-attack-on-ras-isa-126112900377_1.html) - Business Standard - 21:14, Sun 29 Nov Melbourne
 
 ## Middle East
 
@@ -54,7 +54,7 @@ Generated: 21:05 Melbourne - Coverage window: Sat 28 Nov 20:35 -> Sun 29 Nov 21:
 
 ## Europe
 
-- [Spain starts to vote in an election focused on housing issues and potential far-right gains](https://www.euronews.com/2026/11/29/spain-starts-to-vote-in-an-election-focused-on-housing-issues-and-potential-far-right-gain) - Euronews - 20:47, Sun 29 Nov Melbourne
+- [Spain starts to vote in an election focused on housing issues and potential conservative gains](https://www.euronews.com/2026/11/29/spain-starts-to-vote-in-an-election-focused-on-housing-issues-and-potential-far-right-gain) - Euronews - 20:47, Sun 29 Nov Melbourne
 - [Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85](https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85) - Euronews - 19:10, Sun 29 Nov Melbourne
 - [Russia says shot down 1,000 Ukrainian drones overnight](https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight) - Euronews - 17:36, Sun 29 Nov Melbourne
 - [Europe’s wines are losing their zing. Could solar panels help preserve their flavour?](https://www.euronews.com/2026/11/29/europes-wines-are-losing-their-zing-could-solar-panels-help-preserve-their-flavour) - Euronews - 17:02, Sun 29 Nov Melbourne
@@ -63,7 +63,7 @@ Generated: 21:05 Melbourne - Coverage window: Sat 28 Nov 20:35 -> Sun 29 Nov 21:
 ## Africa
 
 - [Goodluck Jonathan was my biology teacher, helped me sell ice cream — Patience](https://www.premiumtimesng.com/entertainment/naija-fashion/928755-goodluck-jonathan-was-my-biology-teacher-helped-me-sell-ice-cream-patience.html) - Premium Times Nigeria - 20:52, Sun 29 Nov Melbourne
-- [JUST IN: Amid bench warrant, Jimmy Odukoya leads Fountain of Life Sunday service](https://www.premiumtimesng.com/entertainment/naija-fashion/928751-just-in-amid-bench-warrant-jimmy-odukoya-leads-fountain-of-life-sunday-service.html) - Premium Times Nigeria - 20:33, Sun 29 Nov Melbourne
+- [Amid bench warrant, Jimmy Odukoya leads Fountain of Life Sunday service](https://www.premiumtimesng.com/entertainment/naija-fashion/928751-just-in-amid-bench-warrant-jimmy-odukoya-leads-fountain-of-life-sunday-service.html) - Premium Times Nigeria - 20:33, Sun 29 Nov Melbourne
 - [EDUCATION: Apply matric strategy to learners from Grade 1 onwards](https://www.dailymaverick.co.za/article/2026-11-29-apply-matric-strategy-to-learners-from-grade-1-onwards/) - Daily Maverick - 19:51, Sun 29 Nov Melbourne
 - [South Sudan lifts state of emergency ahead of delayed elections](http://www.africanews.com/2026/11/29/south-sudan-lifts-state-of-emergency-ahead-of-delayed-elections/) - Africanews - 19:50, Sun 29 Nov Melbourne
 - [SOCCER: Mauricio Pochettino tasked with saving Man United from relegation](https://www.dailymaverick.co.za/article/2026-11-29-mauricio-pochettino-tasked-with-saving-man-united-from-relegation/) - Daily Maverick - 19:43, Sun 29 Nov Melbourne
@@ -77,11 +77,11 @@ Generated: 21:05 Melbourne - Coverage window: Sat 28 Nov 20:35 -> Sun 29 Nov 21:
 
 ## North America
 
+- [5 ways states could expand voting access after Democrats' election gains](https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats) - NPR Top Stories - 21:00, Sun 29 Nov Melbourne
 - [Spaniards vote in contentious election that could see far-right gains](https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez) - NPR Top Stories - 20:38, Sun 29 Nov Melbourne
 - [The Vance v Rubio battle to lead Maga 2.0 is hotting up. One will be bad for the world: the other may be worse | Steve Bloomfield](https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism) - Guardian US - 19:00, Sun 29 Nov Melbourne
 - [Beach Boys co-founder Mike Love dies aged 85](https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit) - NPR Top Stories - 17:29, Sun 29 Nov Melbourne
 - [Boomers coach makes Australian NBA history as he is named Washington Wizards interim](https://www.theguardian.com/sport/2026/nov/29/boomers-coach-makes-australian-nba-history-as-he-is-named-washington-wizards-interim) - Guardian US - 16:55, Sun 29 Nov Melbourne
-- [Georgia GOP chair blames Rick Jackson’s campaign for midterm loss](https://thehill.com/homenews/state-watch/6246386-georgia-gop-election-strategy-failure/) - The Hill - 14:38, Sun 29 Nov Melbourne
 
 **East Asia & Australia**
 - S&P/ASX 200: 8,833.60 (+0.80%) - closed
@@ -97,7 +97,7 @@ Generated: 21:05 Melbourne - Coverage window: Sat 28 Nov 20:35 -> Sun 29 Nov 21:
 - Sensex: 83,339.26 (-1.17%) - closed
 
 **Middle East**
-- Tadawul TASI: 9,964.78 (+0.41%) - still trading
+- Tadawul TASI: 9,981.36 (+0.58%) - still trading
 
 **Europe**
 - FTSE 100: 10,698.80 (+0.84%) - closed
@@ -106,7 +106,7 @@ Generated: 21:05 Melbourne - Coverage window: Sat 28 Nov 20:35 -> Sun 29 Nov 21:
 
 **Africa**
 - JSE Top 40 (Satrix 40 proxy): 10,130.00 (+2.01%) - closed
-- EGX 30: 50,669.10 (+0.71%) - still trading
+- EGX 30: 50,569.60 (+0.51%) - still trading
 
 **South America**
 - Ibovespa: 176,573.35 (-0.13%) - closed
@@ -120,6 +120,6 @@ Generated: 21:05 Melbourne - Coverage window: Sat 28 Nov 20:35 -> Sun 29 Nov 21:
 Feeds: 29/29 fetched OK
 Markets: 17 sources OK
 Pipeline: Path C V2 - deterministic fetch + market endpoints + AI editorial, AI sees only fetched items, markets stay deterministic. Sources: config/feeds.yaml.
-AI editorial: FAILED this run (ValueError: regen call failed: HTTPError) - deterministic edition served, cadence unaffected
+AI editorial: FAILED this run (RuntimeError: HTTP HTTP 503 - retries exhausted) - deterministic edition served, cadence unaffected
 Delivery: Telegram 200
 Saved to: editions/daily-wrapup-2026-11-29.md
