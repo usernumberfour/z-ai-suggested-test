@@ -2,15 +2,15 @@
 
 V2 pipeline (GitHub Actions) - RSS feeds + market endpoints + AI editorial layer (Gemini, when configured).
 
-Generated: 21:05 Melbourne - Coverage window: Sun 29 Nov 20:35 -> Mon 30 Nov 21:05 Melbourne
+Generated: 21:35 Melbourne - Coverage window: Sun 29 Nov 21:05 -> Mon 30 Nov 21:35 Melbourne
 
 ## Melbourne & Victoria
 
+- [Father sentenced for zip-tying daughter](https://www.theage.com.au/national/father-sentenced-for-zip-tying-daughter-20261130-p61il1.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:30, Mon 30 Nov Melbourne
+- [Fatal crash inquest hears taxi driver had methamphetamine in system](https://www.abc.net.au/news/2026-11-30/riverland-taxi-driver-methamphetamine-in-system-2023-fatal-crash/107435716) - ABC News Melbourne - 21:27, Mon 30 Nov Melbourne
+- [Yanchep dad avoids jail after zip-tying two-year-old daughter](https://www.theage.com.au/national/western-australia/yanchep-dad-avoids-jail-after-zip-tying-two-year-old-daughter-20261130-p61ikk.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:05, Mon 30 Nov Melbourne
 - [The prime public library site shifting focus to ‘conference and venue hire’](https://www.theage.com.au/national/queensland/the-prime-public-library-site-shifting-focus-to-conference-and-venue-hire-20261130-p618kj.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:02, Mon 30 Nov Melbourne
 - [Dos and don’ts of yeti couture](https://www.theage.com.au/national/nsw/dos-and-don-ts-of-yeti-couture-20261130-p61iay.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:00, Mon 30 Nov Melbourne
-- [One Nation Victoria projected to win first lower house seat in Lara](https://www.abc.net.au/news/2026-11-30/victoria-one-nation-wins-first-seat-in-lara/107444548) - ABC News Melbourne - 20:29, Mon 30 Nov Melbourne
-- [Perth’s retail woes deepen as fast-fashion giant deserts iconic building](https://www.theage.com.au/national/western-australia/perth-s-retail-woes-deepen-as-fast-fashion-giant-deserts-iconic-building-20261130-p61ikx.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:22, Mon 30 Nov Melbourne
-- [Breaking: Fashion giant H&M to shut flagship Perth CBD store on New Year's Eve](https://www.abc.net.au/news/2026-11-30/fashion-giant-h-m-to-shut-perth-cbd-flagship-store-in-december/107444428) - ABC News Melbourne - 20:10, Mon 30 Nov Melbourne
 
 ## Australia (national)
 
@@ -30,62 +30,62 @@ Generated: 21:05 Melbourne - Coverage window: Sun 29 Nov 20:35 -> Mon 30 Nov 21:
 
 ## Southeast Asia
 
-- [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/) - Rappler - 20:59, Mon 30 Nov Melbourne
-- [Duterte rejects crimes against humanity charges at landmark ICC trial](https://www.channelnewsasia.com/asia/rodrigo-duterte-pleads-not-guilty-icc-trial-6592476) - CNA - 20:52, Mon 30 Nov Melbourne
-- [Picasso, Miro artworks recovered in Malaysia's 1MDB scandal go on display](https://www.channelnewsasia.com/asia/picasso-miro-artworks-malaysias-1mdb-scandal-6592311) - CNA - 20:45, Mon 30 Nov Melbourne
-- [SPECIAL COVERAGE: ICC trial of Rodrigo Duterte](https://www.rappler.com/philippines/video-special-coverage-panel-discussion-icc-trial-rodrigo-duterte/) - Rappler - 20:43, Mon 30 Nov Melbourne
-- [Singapore to vigorously contest US tariff hike, PM Wong rejects Washington's claims as 'misguided and wrong'](https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371) - CNA - 20:30, Mon 30 Nov Melbourne
+- [ICC deputy prosecutor: Duterte was central to drug war killings](https://www.rappler.com/philippines/icc-deputy-prosecutor-rodrigo-duterte-central-drug-war-killings/) - Rappler - 21:31, Mon 30 Nov Melbourne
+- [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/) - Rappler - 21:25, Mon 30 Nov Melbourne
+- [Your A-Z guide to Rodrigo Duterte’s ICC trial](https://www.rappler.com/philippines/definition-terms-rodrigo-duterte-international-criminal-court/) - Rappler - 21:21, Mon 30 Nov Melbourne
+- [Japan, UAE agree to triple joint oil stockpiling capacity in Japan](https://www.channelnewsasia.com/business/japan-uae-agree-triple-joint-oil-stockpiling-capacity-in-japan-6592541) - CNA - 21:19, Mon 30 Nov Melbourne
+- [Man gets jail for taking 203 upskirt photos of colleague he was having affair with](https://www.channelnewsasia.com/singapore/manager-colleague-affair-upskirt-photos-6592386) - CNA - 21:07, Mon 30 Nov Melbourne
 
 ## India
 
-- [Bus carrying voters back to Hyderabad rams lorry near Tuni; 15 injured](https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-voters-back-to-hyderabad-rams-lorry-near-tuni-15-injured/article71759762.ece) - The Hindu (National) - 20:58, Mon 30 Nov Melbourne
-- [Retired ED officer gets 4 years RI in 2012 bribery case in Keralam](https://www.thehindu.com/news/national/kerala/retired-ed-officer-gets-4-years-ri-in-2012-bribery-case-in-keralam/article71760591.ece) - The Hindu (National) - 20:56, Mon 30 Nov Melbourne
-- [Special Parliamentary session on Delimitation LIVE: BJP's goal is delimitation, not women's reservation: Akhilesh Yadav in Lok Sabha](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece) - The Hindu (National) - 20:55, Mon 30 Nov Melbourne
-- [Calcutta High Court releases Abhishek Banerjee’s petition alleging leak of CID probe details to media](https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-releases-abhishek-banerjees-petition-alleging-leak-of-cid-probe-details-to-media/article71760573.ece) - The Hindu (National) - 20:54, Mon 30 Nov Melbourne
-- [₹8.55-crore benami banking racket unearthed in Telangana’s Adilabad; accounts opened on workers’ names](https://www.thehindu.com/news/national/telangana/855-crore-benami-banking-racket-unearthed-in-telanganas-adilabad-accounts-opened-on-workers-names/article71760223.ece) - The Hindu (National) - 20:53, Mon 30 Nov Melbourne
+- [Kanimozhi, Supriya Sule, Harsimrat Badal Join PM Modi's Lunch With Women MPs](https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand) - NDTV - 21:24, Mon 30 Nov Melbourne
+- [CPI to lay siege to Central government offices across Keralam from December 1](https://www.thehindu.com/news/national/kerala/cpi-to-lay-siege-to-central-government-offices-across-keralam-from-december-1/article71760663.ece) - The Hindu (National) - 21:23, Mon 30 Nov Melbourne
+- [Special Parliamentary session on Delimitation LIVE: Opposition says Bill only concerned with delimitation, not women's reservation; 'TMC' MPs bring di](https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece) - The Hindu (National) - 21:22, Mon 30 Nov Melbourne
+- [Actor Breaks Down After IndiGo Denies Boarding Over 1-Minute Delay, Airline Responds](https://www.ndtv.com/india-news/actor-priya-hegde-breaks-down-after-indigo-denies-boarding-over-1-minute-delay-airline-responds-12396231#publisher=newsstand) - NDTV - 21:22, Mon 30 Nov Melbourne
+- [Andhra Pradesh SSC Board Exams 2027 To Begin On March 15, Check Full Schedule](https://www.ndtv.com/education/andhra-pradesh-ssc-board-exams-2027-to-begin-on-march-15-check-full-schedule-12396302#publisher=newsstand) - NDTV - 21:21, Mon 30 Nov Melbourne
 
 ## Middle East
 
+- [Iran threatens to target US data centers in Middle East if war resumes](https://www.middleeastmonitor.com/20261130-iran-threatens-to-target-us-data-centers-in-middle-east-if-war-resumes/) - Middle East Monitor - 21:28, Mon 30 Nov Melbourne
+- [2 German journalists injured in Israeli occupier attack in West Bank: Reports](https://www.middleeastmonitor.com/20261130-2-german-journalists-injured-in-israeli-occupier-attack-in-west-bank-reports/) - Middle East Monitor - 21:18, Mon 30 Nov Melbourne
+- [Hamas says international force deployment to Gaza must not overshadow ceasefire obligations](https://www.middleeastmonitor.com/20261130-hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/) - Middle East Monitor - 21:06, Mon 30 Nov Melbourne
+- [Pakistan sends troops to Saudi Arabia to help defend against Houthis](https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss) - Al Jazeera - 20:43, Mon 30 Nov Melbourne
 - [Trump calls results of Spain’s snap election ‘great news’ as Israel hails right-wing victory](https://www.middleeastmonitor.com/20261130-trump-calls-results-of-spains-snap-election-great-news-as-israel-hails-right-wing-victory/) - Middle East Monitor - 20:42, Mon 30 Nov Melbourne
-- [US military says it destroyed Iranian drone boat trying to lay mines in Strait of Hormuz](https://www.middleeastmonitor.com/20261130-us-military-says-it-destroyed-iranian-drone-boat-trying-to-lay-mines-in-strait-of-hormuz/) - Middle East Monitor - 20:31, Mon 30 Nov Melbourne
-- [Israeli army seeks death penalty for Palestinian for first time](https://www.middleeastmonitor.com/20261130-israeli-army-seeks-death-penalty-for-palestinian-for-first-time/) - Middle East Monitor - 19:18, Mon 30 Nov Melbourne
-- [Israeli settlers step up attacks on Palestinian mosques in West Bank](https://www.middleeastmonitor.com/20261130-israeli-settlers-step-up-attacks-on-palestinian-mosques-in-west-bank/) - Middle East Monitor - 19:04, Mon 30 Nov Melbourne
-- [Indonesia and Kuwait talked oil again. Where is clean energy?](https://www.middleeastmonitor.com/20261130-indonesia-and-kuwait-talked-oil-again-where-is-clean-energy/) - Middle East Monitor - 18:53, Mon 30 Nov Melbourne
 
 ## Europe
 
-- [Chinese spacecraft with Pakistani astronaut returns to Earth, state media says](https://www.euronews.com/2026/11/30/chinese-spacecraft-with-pakistani-astronaut-returns-to-earth-state-media-says) - Euronews - 20:57, Mon 30 Nov Melbourne
-- [Eisenkott could seek minority government, says former Israeli spokesperson](https://www.euronews.com/video/2026/11/30/eisenkott-could-seek-minority-government-says-former-israeli-spokesperson) - Euronews - 20:54, Mon 30 Nov Melbourne
-- [Spain’s benchmark stock index rises as right-wing parties win election majority](https://www.euronews.com/2026/11/30/spains-benchmark-stock-index-rises-as-right-wing-parties-win-election-majority) - Euronews - 20:51, Mon 30 Nov Melbourne
-- [Europe’s data centre boom faces growing backlash from local communities](https://www.euronews.com/2026/11/30/europes-data-centre-boom-faces-growing-backlash-from-local-communities) - Euronews - 20:40, Mon 30 Nov Melbourne
-- [Former Philippines leader Rodrigo Duterte pleads not guilty as ICC crimes against humanity trial opens](https://www.euronews.com/2026/11/30/former-philippines-leader-rodrigo-duterte-goes-on-trial-at-the-icc-for-crimes-against-huma) - Euronews - 20:09, Mon 30 Nov Melbourne
+- [Spain's conservatives and far right head for power, after eight years of Sánchez](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss) - BBC Europe - 21:29, Mon 30 Nov Melbourne
+- [Ebola outbreak kills more than 6,000 in DR Congo as violence slows response](https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response) - Euronews - 21:16, Mon 30 Nov Melbourne
+- [The winners and losers in Spain's election](https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss) - BBC Europe - 21:07, Mon 30 Nov Melbourne
+- [Trump’s Nvidia intervention puts Jensen Huang under scrutiny](https://www.euronews.com/2026/11/30/trumps-nvidia-intervention-puts-jensen-huang-under-scrutiny) - Euronews - 21:07, Mon 30 Nov Melbourne
+- [Spain’s far-right Vox set to make ‘big requests’ in post-election talks, says expert](https://www.euronews.com/video/2026/11/30/spains-far-right-vox-set-to-make-big-requests-in-post-election-talks-says-expert) - Euronews - 21:05, Mon 30 Nov Melbourne
 
 ## Africa
 
+- [Senegal's President Faye says parliamentary rejection of budget bill carries no legal weight](http://www.africanews.com/2026/11/30/senegals-president-faye-says-parliamentary-rejection-of-budget-bill-carries-no-legal-weigh/) - Africanews - 21:26, Mon 30 Nov Melbourne
+- [One soldier killed, another injured in an attack at Ebonyi quarry](https://www.premiumtimesng.com/news/headlines/928983-one-soldier-killed-another-injured-in-an-attack-at-ebonyi-quarry.html) - Premium Times Nigeria - 21:16, Mon 30 Nov Melbourne
+- [2027 Politics Watch: From ADC’s 14-day INEC deadline to opposition unity talks](https://www.premiumtimesng.com/news/top-news/928980-2027-politics-watch-from-adcs-14-day-inec-deadline-to-opposition-unity-talks.html) - Premium Times Nigeria - 21:05, Mon 30 Nov Melbourne
 - [Dangote Refinery completes allotment of 5.3 billion IPO shares worth N2.8 trillion](https://www.premiumtimesng.com/news/top-news/928973-dangote-refinery-completes-allotment-of-5-3-billion-ipo-shares-worth-n2-8-trillion.html) - Premium Times Nigeria - 20:52, Mon 30 Nov Melbourne
-- [NASS Roundup: Tinubu’s revised budget, Delta violence, Bayelsa boat tragedy, other stories from House of Reps](https://www.premiumtimesng.com/news/top-news/928976-nass-roundup-tinubus-revised-budget-delta-violence-bayelsa-boat-tragedy-other-stories-from-house-of-reps.html) - Premium Times Nigeria - 20:49, Mon 30 Nov Melbourne
-- [Spend less, borrow the same: Why Nigeria needs realistic budgets delivered on time, By Posi Olatubosun](https://www.premiumtimesng.com/opinion/928975-spend-less-borrow-the-same-why-nigeria-needs-realistic-budgets-delivered-on-time-by-posi-olatubosun.html) - Premium Times Nigeria - 20:48, Mon 30 Nov Melbourne
-- [INVESTIGATION: How Nigeria’s attempt to protect its seas went wrong from the start](https://www.premiumtimesng.com/investigationspecial-reports/928964-investigation-how-nigerias-attempt-to-protect-its-seas-went-wrong-from-the-start.html) - Premium Times Nigeria - 20:35, Mon 30 Nov Melbourne
-- [Eskom, lessons in electricity-sector reforms, By Uddin Ifeanyi](https://www.premiumtimesng.com/opinion/928962-eskom-lessons-in-electricity-sector-reforms-by-uddin-ifeanyi.html) - Premium Times Nigeria - 20:33, Mon 30 Nov Melbourne
+- [Goma's young people are partying and calling for peace in eastern DR Congo](http://www.africanews.com/2026/11/30/gomas-young-people-are-partying-and-calling-for-peace-in-eastern-dr-congo/) - Africanews - 20:50, Mon 30 Nov Melbourne
 
 ## South America
 
+- [Brazil legend Neymar passes 500 career goals](https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss) - BBC Latin America - 19:07, Mon 30 Nov Melbourne
 - [Chile arrests 14 French athletes for allegedly desecrating archaeological site](https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss) - BBC Latin America - 17:29, Mon 30 Nov Melbourne
 - [Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals](https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss) - Mercopress - 15:32, Mon 30 Nov Melbourne
 - [Spain swings right: PP wins the election and can govern with Vox, which rises to 52 seats](https://en.mercopress.com/2026/11/30/spain-swings-right-pp-wins-the-election-and-can-govern-with-vox-which-rises-to-52-seats?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss) - Mercopress - 13:10, Mon 30 Nov Melbourne
 - [Milei celebrates PP victory in Spain: "Freedom won, socialism lost"](https://en.mercopress.com/2026/11/30/milei-celebrates-pp-victory-in-spain-freedom-won-socialism-lost?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss) - Mercopress - 13:08, Mon 30 Nov Melbourne
-- [Man extradited from Spain charged and jailed in Uruguay over military dictatorship-era Operation Morgan](https://en.mercopress.com/2026/11/30/man-extradited-from-spain-charged-and-jailed-in-uruguay-over-military-dictatorship-era-operation-morgan?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss) - Mercopress - 13:06, Mon 30 Nov Melbourne
 
 ## North America
 
-- [Can Duterte's 'drug war' trial restore faith in international justice?](https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice) - NPR World - 21:00, Mon 30 Nov Melbourne
+- [Can Duterte's 'drug war' trial restore faith in international justice?](https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice) - NPR Top Stories - 21:00, Mon 30 Nov Melbourne
+- [Democrats won big in Texas. Could they loosen the state's strict bans on abortion?](https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson) - NPR Top Stories - 21:00, Mon 30 Nov Melbourne
+- [Could today's AI data centers become tomorrow's abandoned eyesores?](https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt) - NPR Top Stories - 21:00, Mon 30 Nov Melbourne
+- [A simple sleep hack could improve your health](https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health) - NPR Top Stories - 21:00, Mon 30 Nov Melbourne
 - [Powerful Alaska earthquake prompts brief tsunami warning](https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss) - BBC US & Canada - 20:52, Mon 30 Nov Melbourne
-- [Morning news brief](https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief) - NPR Top Stories - 20:39, Mon 30 Nov Melbourne
-- [Schoool buses, hazmats wouldn't have to stop at many rail crossings under DOT plan](https://www.npr.org/2026/11/30/nx-s1-6051020/schoool-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan) - NPR Top Stories - 20:37, Mon 30 Nov Melbourne
-- [Kim Jong-un heading to China for state visit hosted by Xi Jinping](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping) - Guardian US - 20:13, Mon 30 Nov Melbourne
 
 **East Asia & Australia**
-- S&P/ASX 200: 8,923.00 (+1.01%) - closed
+- S&P/ASX 200: 8,930.00 (+1.09%) - closed
 - S&P/NZX 50: 13,947.19 (+0.26%) - closed
 
 **Southeast Asia**
@@ -94,20 +94,20 @@ Generated: 21:05 Melbourne - Coverage window: Sun 29 Nov 20:35 -> Mon 30 Nov 21:
 - JCI: 5,394.30 (+1.05%) - closed
 
 **India**
-- Nifty 50: 25,971.55 (+1.42%) - closed
-- Sensex: 84,578.94 (+1.49%) - closed
+- Nifty 50: 26,150.55 (+2.12%) - closed
+- Sensex: 85,021.02 (+2.02%) - closed
 
 **Middle East**
-- Tadawul TASI: 10,071.33 (+0.62%) - still trading
+- Tadawul TASI: 10,067.24 (+0.58%) - still trading
 
 **Europe**
-- FTSE 100: 10,708.48 (+0.09%) - still trading
-- DAX: 25,440.30 (-0.00%) - still trading
-- EURO STOXX 50: 6,105.28 (+0.26%) - still trading
+- FTSE 100: 10,723.86 (+0.23%) - still trading
+- DAX: 25,457.94 (+0.07%) - still trading
+- EURO STOXX 50: 6,109.97 (+0.34%) - still trading
 
 **Africa**
-- JSE Top 40 (Satrix 40 proxy): 10,200.00 (+0.69%) - still trading
-- EGX 30: 51,089.00 (+0.67%) - still trading
+- JSE Top 40 (Satrix 40 proxy): 10,162.00 (+0.32%) - still trading
+- EGX 30: 51,207.60 (+0.91%) - still trading
 
 **South America**
 - Ibovespa: 176,573.35 (-0.13%) - closed
