@@ -2,15 +2,15 @@
 
 V2 pipeline (GitHub Actions) - RSS feeds + market endpoints + AI editorial layer (Gemini, when configured).
 
-Generated: 21:05 Melbourne - Coverage window: Mon 30 Nov 20:35 -> Tue 01 Dec 21:05 Melbourne
+Generated: 21:35 Melbourne - Coverage window: Mon 30 Nov 21:05 -> Tue 01 Dec 21:35 Melbourne
 
 ## Melbourne & Victoria
 
+- [Taxi death inquest hears warning over 'intimidating' behaviour towards witness](https://www.abc.net.au/news/2026-12-01/berri-fatal-taxi-truck-collision-inquest-coroners-court-sa/107446974) - ABC News Melbourne - 21:18, Tue 01 Dec Melbourne
 - [A trio in harmony](https://www.theage.com.au/national/nsw/a-trio-in-harmony-20261201-p61il6.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:00, Tue 01 Dec Melbourne
 - [Historic Brisbane landmark to house subterranean Holocaust museum](https://www.abc.net.au/news/2026-12-01/historic-brisbane-landmark-will-be-home-to-qld-holocaust-museum/107447714) - ABC News Melbourne - 20:57, Tue 01 Dec Melbourne
 - [Investor activity ‘through the floor’ says Bullock](https://www.theage.com.au/politics/federal/investor-activity-through-the-floor-says-bullock-20261201-p61iyc.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:17, Tue 01 Dec Melbourne
 - [RBA governor warns of more pain to bring inflation down](https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244) - ABC News Melbourne - 20:15, Tue 01 Dec Melbourne
-- [Head addresses post-Cape Town ball-tampering suggestion](https://www.theage.com.au/national/head-addresses-post-cape-town-ball-tampering-suggestion-20261201-p61iyh.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:06, Tue 01 Dec Melbourne
 
 ## Australia (national)
 
@@ -30,43 +30,43 @@ Generated: 21:05 Melbourne - Coverage window: Mon 30 Nov 20:35 -> Tue 01 Dec 21:
 
 ## Southeast Asia
 
-- [Why Malaysia’s visa rollback for Indian tourists could be an ‘own goal’](https://www.scmp.com/week-asia/lifestyle-culture/article/3376441/why-malaysias-visa-rollback-indian-tourists-could-be-own-goal) - SCMP Asia - 21:03, Tue 01 Dec Melbourne
-- [LIVE UPDATES: Impeachment trial of Vice President Sara Duterte](https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/) - Rappler - 21:01, Tue 01 Dec Melbourne
-- [FACT CHECK: P22.9-billion ASEAN budget not just for 3-day Manila summit](https://www.rappler.com/newsbreak/fact-check/asean-budget-not-just-manila-summit/) - Rappler - 21:00, Tue 01 Dec Melbourne
-- [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/) - Rappler - 20:50, Tue 01 Dec Melbourne
-- [RESULTS: November 2026 Geologists Computer-Based Licensure Examination](https://www.rappler.com/bulletin-board/examination-results/geologists-computer-based-licensure-november-2026/) - Rappler - 20:35, Tue 01 Dec Melbourne
+- [Indonesian sovereign fund executive resigns as profits lag](https://www.channelnewsasia.com/asia/indonesia-pandu-sjahrir-danantara-sovereign-fund-resign-6595796) - CNA - 21:29, Tue 01 Dec Melbourne
+- [LIVE UPDATES: Impeachment trial of Vice President Sara Duterte](https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/) - Rappler - 21:28, Tue 01 Dec Melbourne
+- [Lloyds Bank CEO says lender sees no fresh AI security concerns yet from recent breakthroughs](https://www.channelnewsasia.com/business/lloyds-bank-ceo-says-lender-sees-no-fresh-ai-security-concerns-yet-recent-breakthroughs-6595806) - CNA - 21:26, Tue 01 Dec Melbourne
+- [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/) - Rappler - 21:26, Tue 01 Dec Melbourne
+- [Giant lotus-shaped structures rise along Vietnam's first bridge-and-tunnel sea crossing](https://e.vnexpress.net/photo/traffic/giant-lotus-shaped-structures-rise-along-vietnams-first-bridge-and-tunnel-sea-crossing-5151011.html) - VnExpress International - 21:24, Tue 01 Dec Melbourne
 
 ## India
 
-- [Congress MP Prashant Padole ‘fit to fly’ after sustaining injuries in Nagpur car crash](https://www.thehindu.com/news/national/maharashtra/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur/article71763997.ece) - The Hindu (National) - 20:50, Tue 01 Dec Melbourne
-- [TVS Motor sales rise 12% year-on-year to 581,000 units in November](https://www.business-standard.com/companies/news/tvs-motor-sales-rise-12-year-on-year-to-581-000-units-in-november-126120100578_1.html) - Business Standard - 20:49, Tue 01 Dec Melbourne
-- [Special Parliament session on delimitation: Tension among Opposition parties reaches Lok Sabha, as House debates Bill](https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece) - The Hindu (National) - 20:49, Tue 01 Dec Melbourne
-- [M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint](https://www.business-standard.com/markets/news/m-m-shares-tank-4-turn-top-sensex-loser-after-nov-auto-sales-disappoint-126120100652_1.html) - Business Standard - 20:49, Tue 01 Dec Melbourne
-- [Complaint box at Indiramma Housing towers site; Ministers lay foundation stone for houses over two acres in Secunderabad Cantonment](https://www.thehindu.com/news/cities/Hyderabad/complaint-box-at-indiramma-housing-towers-site-ministers-lay-foundation-stone-for-houses-over-two-acres-in-secunderabad-cantonment/article71764462.ece) - The Hindu (National) - 20:49, Tue 01 Dec Melbourne
+- [Farmers block road in Kalaburagi, KPRS seeks release of 15 tmcft water by Maharashtra to Bhima river](https://www.thehindu.com/news/national/karnataka/farmers-block-road-in-kalaburagi-kprs-seeks-release-of-15-tmcft-water-by-maharashtra-to-bhima-river/article71764759.ece) - The Hindu (National) - 21:26, Tue 01 Dec Melbourne
+- [It is about country, not a Congress-BJP fight: Supriya Sule defends support for women quota bills](https://www.thehindu.com/news/national/maharashtra/it-is-about-country-not-a-congress-bjp-fight-supriya-sule-defends-support-for-women-quota-bills/article71764747.ece) - The Hindu (National) - 21:21, Tue 01 Dec Melbourne
+- [SC allows injured Cong MP Padole to attend LS debate on delimitation Bill](https://www.business-standard.com/politics/sc-allows-injured-cong-mp-padole-to-attend-ls-debate-on-delimitation-bill-126120100598_1.html) - Business Standard - 21:20, Tue 01 Dec Melbourne
+- [India's power consumption rises 11% to 136.54 billion units in November](https://www.business-standard.com/industry/news/india-s-power-consumption-rises-11-to-136-54-billion-units-in-november-126120100606_1.html) - Business Standard - 21:18, Tue 01 Dec Melbourne
+- [Farmers demand use of Kotagiri Road during peak hours to transport vegetables to Mettupalayam](https://www.thehindu.com/news/cities/Coimbatore/farmers-demand-use-of-kotagiri-road-during-peak-hours-to-transport-vegetables-to-mettupalayam/article71764574.ece) - The Hindu (National) - 21:18, Tue 01 Dec Melbourne
 
 ## Middle East
 
+- [Eisenkot says talks with Likud have reached deadlock](https://www.middleeastmonitor.com/20261201-eisenkot-says-talks-with-likud-have-reached-deadlock/) - Middle East Monitor - 21:13, Tue 01 Dec Melbourne
+- [Kuwait refuses to face Israel in youth goalball match](https://www.middleeastmonitor.com/20261201-kuwait-refuses-to-face-israel-in-youth-goalball-match/) - Middle East Monitor - 21:07, Tue 01 Dec Melbourne
 - [UN official: 19 million people need aid in North Africa and Sudan](https://www.middleeastmonitor.com/20261201-un-official-19-million-people-need-aid-in-north-africa-and-sudan/) - Middle East Monitor - 20:57, Tue 01 Dec Melbourne
+- [Palestine solidarity on display in Turkish football](https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss) - Al Jazeera - 20:54, Tue 01 Dec Melbourne
 - [Israel moves to block Turkish bid to secure Interpol arrest warrants for officials](https://www.middleeastmonitor.com/20261201-israel-moves-to-block-turkish-bid-to-secure-interpol-arrest-warrants-for-officials/) - Middle East Monitor - 20:51, Tue 01 Dec Melbourne
-- [Israeli settlers target churches in attacks on Palestinian villages](https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss) - Al Jazeera - 20:43, Tue 01 Dec Melbourne
-- [Social media post about Egyptian university professor sleeping on street sparks controversy](https://www.middleeastmonitor.com/20261201-social-media-post-about-egyptian-university-professor-sleeping-on-street-sparks-controversy/) - Middle East Monitor - 20:40, Tue 01 Dec Melbourne
-- [Why Russia and China’s Eyes Are Not on Palestine](https://www.middleeastmonitor.com/20261201-why-russia-and-chinas-eyes-are-not-on-palestine/) - Middle East Monitor - 20:19, Tue 01 Dec Melbourne
 
 ## Europe
 
-- [EU imposes import restrictions on Chinese hybrid cars](https://www.euronews.com/video/2026/12/01/eu-imposes-import-restrictions-on-chinese-hybrid-cars) - Euronews - 20:56, Tue 01 Dec Melbourne
-- [Sánchez's resignation is a 'responsible decision', says Socialist MEP López Aguilar](https://www.euronews.com/video/2026/12/01/sanchezs-resignation-is-a-responsible-decision-says-socialist-mep-lopez-aguilar) - Euronews - 20:53, Tue 01 Dec Melbourne
-- [Finnish colonel hopes militarised borders are "not the new normal"](https://www.euronews.com/video/2026/12/01/finnish-colonel-hopes-militarised-borders-are-not-the-new-normal) - Euronews - 20:53, Tue 01 Dec Melbourne
-- [Google stops work on Belgian AI data centre amid permit dispute](https://www.euronews.com/video/2026/12/01/google-stops-work-on-belgian-ai-data-centre-amid-permit-dispute) - Euronews - 20:36, Tue 01 Dec Melbourne
-- [Video shows Harry Styles fan falling from balcony while posing for photos](https://www.euronews.com/2026/12/01/video-shows-harry-styles-fan-falling-from-balcony-while-posing-for-photos) - Euronews - 20:33, Tue 01 Dec Melbourne
+- [UN accuses Israel of likely 'crimes against humanity' in Lebanon](https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon) - Euronews - 21:27, Tue 01 Dec Melbourne
+- [Chinese man arrested after student pushed to death at Tokyo station](https://www.euronews.com/video/2026/12/01/chinese-man-arrested-after-student-pushed-to-death-at-tokyo-station) - Euronews - 21:26, Tue 01 Dec Melbourne
+- [Melania Trump unveils "America in Bloom" White House Christmas decorations](https://www.euronews.com/video/2026/12/01/melania-trump-unveils-america-in-bloom-white-house-christmas-decorations) - Euronews - 21:23, Tue 01 Dec Melbourne
+- [Carney blasts 'shameful' World Aquatics' move to strip Canada of events over Russian athlete ban](https://www.euronews.com/2026/12/01/carney-blasts-shameful-world-aquatics-move-to-strip-canada-of-events-over-russian-athlete-) - Euronews - 21:21, Tue 01 Dec Melbourne
+- [Rosewood Doha ramps up culinary collaborations with renowned chefs](https://www.euronews.com/2026/12/01/rosewood-doha-ramps-up-culinary-collaborations-with-renowned-chefs) - Euronews - 21:20, Tue 01 Dec Melbourne
 
 ## Africa
 
-- [NGX suspends first-day IPO price movement limit as Dangote Refinery lists shares](https://www.premiumtimesng.com/business/business-news/929219-ngx-suspends-first-day-ipo-price-movement-limit-as-dangote-refinery-lists-shares.html) - Premium Times Nigeria - 20:26, Tue 01 Dec Melbourne
-- [Jonathan leads election mediation mission to Gambia ahead of presidential election](https://www.premiumtimesng.com/news/top-news/929215-jonathan-leads-election-mediation-mission-to-gambia-ahead-of-presidential-election.html) - Premium Times Nigeria - 20:20, Tue 01 Dec Melbourne
-- [Volunteers in DRC receive candidate vaccine against Bundibugyo strain of Ebola](http://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/) - Africanews - 20:17, Tue 01 Dec Melbourne
-- [UN food agencies warn of new hunger hotspots as El Niño fears mount](http://www.africanews.com/2026/11/30/un-food-agencies-warn-of-new-hunger-hotspots-as-el-nino-fears-mount/) - Africanews - 20:16, Tue 01 Dec Melbourne
-- [Talib Ahmed Bensouda, the young ex-mayor shaking up Gambia's presidential race](http://www.africanews.com/2026/11/30/talib-ahmed-bensouda-the-young-ex-mayor-shaking-up-gambias-presidential-race/) - Africanews - 20:05, Tue 01 Dec Melbourne
+- [North Korean leader Kim makes first state visit to China after 15 years in](https://www.dailymaverick.co.za/article/2026-12-01-north-korean-leader-kim-makes-first-state-visit-to-china-after-15-years-in/) - Daily Maverick - 21:40, Tue 01 Dec Melbourne
+- [Israel’s Eisenkot speaks with Trump as coalition talks gain steam](https://www.dailymaverick.co.za/article/2026-12-01-israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam/) - Daily Maverick - 21:40, Tue 01 Dec Melbourne
+- [EU agrees to expand and strengthen carbon emissions border levy](https://www.dailymaverick.co.za/article/2026-12-01-eu-agrees-to-expand-and-strengthen-carbon-emissions-border-levy/) - Daily Maverick - 21:40, Tue 01 Dec Melbourne
+- [Thames Water’s creditors offer $4.58 billion in equity in rescue bid](https://www.dailymaverick.co.za/article/2026-12-01-thames-waters-creditors-offer-458-billion-in-equity-in-rescue-bid/) - Daily Maverick - 21:39, Tue 01 Dec Melbourne
+- [ICPC replaces six-count charge against Uche Nnaji with one](https://www.premiumtimesng.com/news/top-news/929227-icpc-replaces-six-count-charge-against-uche-nnaji-with-one.html) - Premium Times Nigeria - 21:33, Tue 01 Dec Melbourne
 
 ## South America
 
@@ -78,14 +78,14 @@ Generated: 21:05 Melbourne - Coverage window: Mon 30 Nov 20:35 -> Tue 01 Dec 21:
 
 ## North America
 
-- [Ukrainians adapt to Russian attacks on railway system](https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system) - NPR World - 20:45, Tue 01 Dec Melbourne
-- [Nvidia's extraordinary rise from start-up to multi-trillion-dollar company](https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss) - BBC US & Canada - 20:19, Tue 01 Dec Melbourne
-- [UK annual house price growth stalls in November as higher living costs and mortgage rates bite – business live](https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates) - Guardian US - 20:01, Tue 01 Dec Melbourne
-- [Nvidia's Huang faces national security questions from Congress over alleged China spy](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss) - BBC US & Canada - 18:59, Tue 01 Dec Melbourne
-- [Canadian government detects suspected AI-assisted cyberattack](https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack) - NPR Top Stories - 17:21, Tue 01 Dec Melbourne
+- [How Nvidia became a money-making machine worth trillions](https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss) - BBC US & Canada - 21:22, Tue 01 Dec Melbourne
+- [British factories boosted by spending on AI and defence, survey shows - business live](https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates) - Guardian US - 21:19, Tue 01 Dec Melbourne
+- [Panthers run rampant on Hubbard’s career-best night and extend Bucs’ skid](https://www.theguardian.com/sport/2026/dec/01/panthers-buccaneers-monday-night-football-chuba-hubbard-baker-mayfield) - Guardian US - 21:15, Tue 01 Dec Melbourne
+- [Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy](https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair) - Guardian US - 21:00, Tue 01 Dec Melbourne
+- [USWNT World Cup squad projection: who will Emma Hayes take to Brazil?](https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster) - Guardian US - 21:00, Tue 01 Dec Melbourne
 
 **East Asia & Australia**
-- S&P/ASX 200: 9,005.00 (+0.85%) - closed
+- S&P/ASX 200: 9,006.00 (+0.86%) - closed
 - S&P/NZX 50: 14,032.31 (+0.61%) - closed
 
 **Southeast Asia**
@@ -94,20 +94,20 @@ Generated: 21:05 Melbourne - Coverage window: Mon 30 Nov 20:35 -> Tue 01 Dec 21:
 - JCI: 5,476.18 (+1.52%) - closed
 
 **India**
-- Nifty 50: 25,989.70 (-0.62%) - closed
-- Sensex: 84,710.19 (-0.37%) - closed
+- Nifty 50: 25,893.25 (-0.98%) - closed
+- Sensex: 84,483.08 (-0.63%) - closed
 
 **Middle East**
-- Tadawul TASI: 10,144.71 (+0.23%) - still trading
+- Tadawul TASI: 10,145.55 (+0.23%) - still trading
 
 **Europe**
-- FTSE 100: 10,739.06 (+0.41%) - still trading
-- DAX: 25,519.37 (+0.57%) - still trading
-- EURO STOXX 50: 6,117.56 (+0.42%) - still trading
+- FTSE 100: 10,735.36 (+0.38%) - still trading
+- DAX: 25,555.35 (+0.72%) - still trading
+- EURO STOXX 50: 6,122.20 (+0.49%) - still trading
 
 **Africa**
-- JSE Top 40 (Satrix 40 proxy): 10,225.00 (+0.58%) - still trading
-- EGX 30: 51,662.30 (+1.00%) - still trading
+- JSE Top 40 (Satrix 40 proxy): 10,264.00 (+0.96%) - still trading
+- EGX 30: 51,550.90 (+0.78%) - still trading
 
 **South America**
 - Ibovespa: 178,348.24 (+1.01%) - closed
@@ -121,6 +121,6 @@ Generated: 21:05 Melbourne - Coverage window: Mon 30 Nov 20:35 -> Tue 01 Dec 21:
 Feeds: 29/29 fetched OK
 Markets: 17 sources OK
 Pipeline: Path C V2 - deterministic fetch + market endpoints + AI editorial, AI sees only fetched items, markets stay deterministic. Sources: config/feeds.yaml.
-AI editorial: FAILED this run (ValueError: region headers mismatch: expected ['Melbourne & Victoria', 'Australia (national)', 'Pacific', 'Southeast Asia', 'India', 'Middle East', 'Europe', 'Africa', 'South America', 'North ) - deterministic edition served, cadence unaffected
+AI editorial: FAILED this run (ValueError: empty text (finishReason: MAX_TOKENS)) - deterministic edition served, cadence unaffected
 Delivery: Telegram 200
 Saved to: editions/daily-wrapup-2026-12-01.md
