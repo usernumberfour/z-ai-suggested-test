@@ -448,6 +448,19 @@ def _ai_validate(j, pool_urls, region_titles):
     return body, None
 
 
+def _log_usage(j, model, label="response"):
+    """Log prompt, thinking, output, and total token counts from usageMetadata."""
+    um = j.get("usageMetadata") or {}
+    if not um:
+        return
+    p_tok = um.get("promptTokenCount", 0)
+    t_tok = um.get("thoughtsTokenCount", 0)
+    c_tok = um.get("candidatesTokenCount", 0)
+    tot_tok = um.get("totalTokenCount", p_tok + t_tok + c_tok)
+    log(f"  AI editorial tokens ({model}, {label}): "
+        f"prompt={p_tok}, thinking={t_tok}, output={c_tok}, total={tot_tok}")
+
+
 def _gemini_call(model, payload, key, timeout=240):
     """One generateContent request. Raises urllib.error.HTTPError on HTTP errors
     and TimeoutError/URLError when the model does not answer in time."""
@@ -562,6 +575,7 @@ def ai_edition(cfg, regions_out, now_melb):
             log(f"  AI editorial: attempt {attempts}/4 ({tag}, model={m})")
             j = _gemini_call(m, _payload(extra), key)
             model = m
+            _log_usage(j, model, tag)
             break
         except urllib.error.HTTPError as ex:
             error_note = f"HTTP {ex.code}"
@@ -644,6 +658,7 @@ def ai_edition(cfg, regions_out, now_melb):
             "at temperature 0.2")
         try:
             j = _gemini_call(model, _payload({"temperature": 0.2}), key)
+            _log_usage(j, model, "regen")
             body, why = _ai_validate(j, pool_urls, region_titles)
         except Exception as ex:   # HTTP/timeout on regen -> honest fallback
             why = f"regen call failed: {type(ex).__name__}"
