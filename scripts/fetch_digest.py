@@ -655,9 +655,9 @@ mk = {}
 for l in text.splitlines():
 if l.startswith("## "):
 cur = l[3:].strip()
-elif cur and l.startswith("- [") and "](" in l:
-heads.append((cur, l3:l.index("].strip()))
-cur = None
+        elif cur and l.startswith("- [") and "](" in l:
+            heads.append((cur, l[3:l.index("](")].strip()))
+            cur = None
 else:
 m = re.match(r"- (.+?): [\d,.]+ (([+-][\d.]+)%", l)
 if m:
