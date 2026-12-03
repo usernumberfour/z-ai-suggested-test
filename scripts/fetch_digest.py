@@ -448,6 +448,19 @@ def _ai_validate(j, pool_urls, region_titles):
     return body, None
 
 
+def _log_usage(j, model, label="response"):
+    """Log prompt, thinking, output, and total token counts from usageMetadata."""
+    um = j.get("usageMetadata") or {}
+    if not um:
+        return
+    p_tok = um.get("promptTokenCount", 0)
+    t_tok = um.get("thoughtsTokenCount", 0)
+    c_tok = um.get("candidatesTokenCount", 0)
+    tot_tok = um.get("totalTokenCount", p_tok + t_tok + c_tok)
+    log(f"  AI editorial tokens ({model}, {label}): "
+        f"prompt={p_tok}, thinking={t_tok}, output={c_tok}, total={tot_tok}")
+
+
 def _gemini_call(model, payload, key, timeout=240):
     """One generateContent request. Raises urllib.error.HTTPError on HTTP errors
     and TimeoutError/URLError when the model does not answer in time."""
@@ -498,7 +511,7 @@ def ai_edition(cfg, regions_out, now_melb):
     Resilience queue (max 4 attempts; each failure class enqueues its recovery):
       404 (model retired)   -> ListModels discovery, retry on another model
       429/5xx (high demand) -> wait, retry same model, then switch models
-      timeout               -> retry with thinking disabled
+      timeout               -> retry with minimal thinking, then plain retry
     Discovery never re-picks a model that already failed this run.
     Returns (body_lines, model_string). Raises on any failure - the caller
     falls back to the deterministic edition. Markets never enter this function."""
@@ -530,18 +543,25 @@ def ai_edition(cfg, regions_out, now_melb):
             pool_urls.add(it["url"])
         pool["regions"].append(entry)
     prompt = AI_PROMPT + json.dumps(pool, ensure_ascii=False)
-    base_cfg = {"temperature": 0.4, "maxOutputTokens": 8000}
+    base_cfg = {
+        "temperature": 0.4,
+        "maxOutputTokens": 32768,
+        "thinkingConfig": {"thinkingLevel": "LOW"},
+    }
     TRANSIENT = {429, 500, 502, 503, 504}   # high-demand / server-hiccup codes
 
     def _payload(extra_cfg):
+        cfg_merged = dict(base_cfg, **extra_cfg)
+        if cfg_merged.get("thinkingConfig") is None:
+            cfg_merged.pop("thinkingConfig", None)
         return {"contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": dict(base_cfg, **extra_cfg)}
+                "generationConfig": cfg_merged}
 
     # Attempt queue - each failure class enqueues its own recovery attempt:
     #   404                  -> discover a working model (failed model excluded)
     #   429/5xx (high demand)-> wait, retry same model, then switch models
-    #   timeout              -> retry with thinking disabled, then plain retry
-    #   400 on no-thinking   -> plain retry (thinkingConfig schema drift)
+    #   timeout              -> retry with minimal thinking, then plain retry
+    #   400 on thinkingCfg   -> plain retry without thinkingConfig (schema drift)
     # Capped at 4 attempts; the caller's deterministic fallback covers exhaustion.
     queue = [(model, {}, "standard")]
     queued = {(model, "standard")}
@@ -555,6 +575,7 @@ def ai_edition(cfg, regions_out, now_melb):
             log(f"  AI editorial: attempt {attempts}/4 ({tag}, model={m})")
             j = _gemini_call(m, _payload(extra), key)
             model = m
+            _log_usage(j, model, tag)
             break
         except urllib.error.HTTPError as ex:
             error_note = f"HTTP {ex.code}"
@@ -600,21 +621,21 @@ def ai_edition(cfg, regions_out, now_melb):
                     if (alt, "discovered") not in queued:
                         queued.add((alt, "discovered"))
                         queue.insert(0, (alt, {}, "discovered"))
-            elif ex.code == 400 and tag == "no-thinking":
-                log("  AI editorial: thinking-disabled rejected (HTTP 400) - plain retry")
+            elif ex.code == 400 and tag != "plain-retry":
+                log("  AI editorial: thinkingConfig rejected (HTTP 400) - plain retry")
                 if (m, "plain-retry") not in queued:
                     queued.add((m, "plain-retry"))
-                    queue.insert(0, (m, {}, "plain-retry"))
+                    queue.insert(0, (m, {"thinkingConfig": None}, "plain-retry"))
             else:
                 raise
         except (TimeoutError, urllib.error.URLError):
             error_note = "timeout"
-            if "thinkingConfig" not in extra:
+            if tag != "no-thinking":
                 log(f"  AI editorial: attempt {attempts} timed out - "
-                    "retrying with thinking disabled")
+                    "retrying with minimal thinking")
                 if (m, "no-thinking") not in queued:
                     queued.add((m, "no-thinking"))
-                    queue.insert(0, (m, {"thinkingConfig": {"thinkingBudget": 0}},
+                    queue.insert(0, (m, {"thinkingConfig": {"thinkingLevel": "LOW"}},
                                      "no-thinking"))
             else:
                 raise
@@ -637,6 +658,7 @@ def ai_edition(cfg, regions_out, now_melb):
             "at temperature 0.2")
         try:
             j = _gemini_call(model, _payload({"temperature": 0.2}), key)
+            _log_usage(j, model, "regen")
             body, why = _ai_validate(j, pool_urls, region_titles)
         except Exception as ex:   # HTTP/timeout on regen -> honest fallback
             why = f"regen call failed: {type(ex).__name__}"
