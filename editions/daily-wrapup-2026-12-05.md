@@ -2,13 +2,15 @@
 
 V2 pipeline (GitHub Actions) - RSS feeds + market endpoints + AI editorial layer (Gemini, when configured).
 
-Generated: 21:05 Melbourne - Coverage window: Fri 04 Dec 20:35 -> Sat 05 Dec 21:05 Melbourne
+Generated: 21:35 Melbourne - Coverage window: Fri 04 Dec 21:05 -> Sat 05 Dec 21:35 Melbourne
 
 ## Melbourne & Victoria
 
-- [Two Australians taken hostage after Pakistani mine attacked by separatists](https://www.theage.com.au/politics/federal/two-australians-taken-hostage-as-pakistani-mine-attacked-by-separatists-20261205-p61k2n.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:48, Sat 05 Dec Melbourne
+- [Scorchers skittled in WBBL final as Sixers eye third title](https://www.abc.net.au/news/2026-12-05/sydney-sixers-perth-scorchers-wbbl-final/107466180) - ABC News Melbourne - 21:04, Sat 05 Dec Melbourne
 - [New country, same result: Nawaqanitawase scores try on Japanese debut](https://www.theage.com.au/sport/rugby-union/new-country-same-result-nawaqanitawase-scores-try-on-japanese-debut-20261205-p61k2m.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:52, Sat 05 Dec Melbourne
+- [‘I wish to remain alive’: Two Australians taken hostage after Pakistani mine attacked by separatists](https://www.theage.com.au/politics/federal/two-australians-taken-hostage-as-pakistani-mine-attacked-by-separatists-20261205-p61k2n.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:48, Sat 05 Dec Melbourne
 - [Hostility won't impact Bancroft's Test recall chances](https://www.theage.com.au/national/hostility-wont-impact-bancrofts-test-recall-chances-20261205-p61k3b.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:41, Sat 05 Dec Melbourne
+- [Verrills eyes back-to-back premierships with new team](https://www.theage.com.au/sport/nrl/verrills-eyes-back-to-back-premierships-with-new-team-20261205-p61k3a.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:39, Sat 05 Dec Melbourne
 
 ## Australia (national)
 
@@ -26,34 +28,33 @@ Generated: 21:05 Melbourne - Coverage window: Fri 04 Dec 20:35 -> Sat 05 Dec 21:
 ## Southeast Asia
 
 - [Binance launches $10 million program to help crypto prepare for AI-driven encryption threats](https://www.channelnewsasia.com/business/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-threats-6606686) - CNA - 20:32, Sat 05 Dec Melbourne
-- [Clay institute yet to decide who would get $1M for AI-assisted proof of math's most famous problem](https://e.vnexpress.net/news/news/education/clay-institute-yet-to-decide-who-would-get-1m-for-ai-assisted-proof-of-math-s-most-famous-problem-5152378.html) - VnExpress International - 20:30, Sat 05 Dec Melbourne
 - [New 2km Clementi Nature Trail completes recreational loop that includes part of Rail Corridor](https://www.channelnewsasia.com/singapore/new-clementi-nature-trail-open-rail-corridor-6606621) - CNA - 20:29, Sat 05 Dec Melbourne
 
 ## India
 
-- [Delimitation Bill: Rashid, Owaisi traded their principles, says Omar Abdullah](https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-rashid-owaisi-traded-their-principles-says-omar-abdullah/article71780362.ece) - The Hindu (National) - 21:00, Sat 05 Dec Melbourne
-- [High Court asks Meta not to suspend World Hindu Foundation’s Insta handle till December 7](https://www.thehindu.com/news/national/maharashtra/high-court-asks-meta-not-to-suspend-world-hindu-foundations-insta-handle-till-december-7/article71780412.ece) - The Hindu (National) - 20:56, Sat 05 Dec Melbourne
-- [B.Tech student ends life in IIT Madras](https://www.thehindu.com/news/national/tamil-nadu/btech-student-ends-his-life-in-iit-madras/article71779987.ece) - The Hindu (National) - 20:49, Sat 05 Dec Melbourne
+- [FDA suspends licences of eateries linked to Karan Johar and actor Malaika Arora over food safety issues](https://www.thehindu.com/news/cities/mumbai/fda-suspends-licences-of-five-eateries-including-two-mumbai-restaurants-linked-to-malaika-arora-karan-johar/article71780108.ece) - The Hindu (National) - 21:26, Sat 05 Dec Melbourne
+- [Vigilance searches Kerala Financial Corporation headquarters over ₹60.8-crore investment in Anil Ambani firm](https://www.thehindu.com/news/national/kerala/vigilance-searches-kerala-financial-corporation-headquarters-over-608-crore-investment-in-anil-ambani-firm/article71780453.ece) - The Hindu (National) - 21:18, Sat 05 Dec Melbourne
+- [Passage of women’s reservation Bill historic decision: Rajnath Singh](https://www.thehindu.com/news/national/passage-of-womens-reservation-bill-historic-decision-rajnath-singh/article71780444.ece) - The Hindu (National) - 21:18, Sat 05 Dec Melbourne
+- [Restraining order on ‘Maatrubhumi’ song challenged in Supreme Court](https://www.thehindu.com/news/national/restraining-order-on-maatrubhumi-song-challenged-in-supreme-court/article71780374.ece) - The Hindu (National) - 21:17, Sat 05 Dec Melbourne
 
 ## Middle East
 
 - [‘Enough with the siege’: Gaza’s residents battle floodwaters and disease](https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss) - Al Jazeera - 20:27, Sat 05 Dec Melbourne
 - [In Yemen’s besieged Taiz, war forces children to learn from home](https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss) - Al Jazeera - 19:57, Sat 05 Dec Melbourne
 - [Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’](https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss) - Al Jazeera - 13:14, Sat 05 Dec Melbourne
-- [Rights group urges probe into suspected Israeli looting of property in Gaza](https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss) - Al Jazeera - 12:21, Sat 05 Dec Melbourne
 
 ## Europe
 
 - [Off the Record: The death of the European socialist](https://www.euronews.com/2026/12/05/off-the-record-the-death-of-the-european-socialist) - Euronews - 21:00, Sat 05 Dec Melbourne
 - [Smartphone-based training could help prevent migraines, Norwegian study finds](https://www.euronews.com/2026/12/05/smartphone-based-training-could-help-prevent-migraines-norwegian-study-finds) - Euronews - 19:39, Sat 05 Dec Melbourne
-- [Attack on Canadian-operated mining project in Pakistan kills five](https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five) - Euronews - 19:35, Sat 05 Dec Melbourne
 - [Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations](https://www.euronews.com/video/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations) - Euronews - 19:15, Sat 05 Dec Melbourne
 
 ## Africa
 
-- [Gambians vote for next president with incumbent seeking a third term](http://www.africanews.com/2026/12/05/gambians-vote-for-next-president-with-incumbent-seeking-a-third-term/) - Africanews - 19:06, Sat 05 Dec Melbourne
+- [Court sacks Kaduna ADC governorship candidate](https://www.premiumtimesng.com/news/930260-court-sacks-kaduna-adc-governorship-candidate.html) - Premium Times Nigeria - 21:25, Sat 05 Dec Melbourne
+- [Ondo varsity explains tuition hike as students demand downward review](https://www.premiumtimesng.com/news/more-news/930283-ondo-varsity-explains-tuition-hike-as-students-demand-downward-review.html) - Premium Times Nigeria - 21:17, Sat 05 Dec Melbourne
+- [What to expect as Nigeria hosts Africa’s first global ministerial conference on antimicrobial resistance](https://www.premiumtimesng.com/news/headlines/930281-what-to-expect-as-nigeria-hosts-africas-first-global-ministerial-conference-on-antimicrobial-resistance.html) - Premium Times Nigeria - 20:46, Sat 05 Dec Melbourne
 - [Fans celebrate fallen music star Jose Chameleone at concert in Kampala](http://www.africanews.com/2026/12/05/fans-celebrate-fallen-music-star-jose-chameleone-at-concert-in-kampala/) - Africanews - 20:32, Sat 05 Dec Melbourne
-- [DIGITAL DIVIDES: Geordin Hill-Lewis holds the key to South Africa’s data centre future](https://www.dailymaverick.co.za/article/2026-12-05-geordin-hill-lewis-holds-the-key-to-south-africas-data-centre-future/) - Daily Maverick - 18:19, Sat 05 Dec Melbourne
 
 ## South America
 
@@ -62,10 +63,10 @@ Generated: 21:05 Melbourne - Coverage window: Fri 04 Dec 20:35 -> Sat 05 Dec 21:
 
 ## North America
 
-- [US F-16 fighter jet pilot rescued after crashing near strait of Hormuz](https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz) - Guardian US - 18:24, Sat 05 Dec Melbourne
-  _↳ same story: see Middle East_
-- [Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary](https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary) - NPR Top Stories - 16:33, Sat 05 Dec Melbourne
-- [Meet the face behind a viral AI chatbot](https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss) - BBC US & Canada - 17:56, Sat 05 Dec Melbourne
+- [‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US](https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences) - Guardian US - 21:00, Sat 05 Dec Melbourne
+- [PWHL 2026-27 season preview: new teams, old rivals and Olympic gold medalists](https://www.theguardian.com/sport/2026/dec/05/pwhl-2026-27-season-preview-teams-schedule-how-to-watch) - Guardian US - 21:00, Sat 05 Dec Melbourne
+- ['This is an emergency.' Cities brace for Medicaid cuts with disaster plans](https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command) - NPR Top Stories - 21:00, Sat 05 Dec Melbourne
+- [The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa](https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa) - NPR Top Stories - 21:00, Sat 05 Dec Melbourne
 **East Asia & Australia**
 - S&P/ASX 200: 9,161.90 (+0.44%) - closed
 - S&P/NZX 50: 14,125.04 (+0.46%) - closed
