@@ -2,13 +2,15 @@
 
 V2 pipeline (GitHub Actions) - RSS feeds + market endpoints + AI editorial layer (Gemini, when configured).
 
-Generated: 21:05 Melbourne - Coverage window: Sat 05 Dec 20:35 -> Sun 06 Dec 21:05 Melbourne
+Generated: 21:35 Melbourne - Coverage window: Sat 05 Dec 21:05 -> Sun 06 Dec 21:35 Melbourne
 
 ## Melbourne & Victoria
 
-- [Chris Minns receives rapturous applause at Bondi event](https://www.theage.com.au/national/chris-minns-receives-rapturous-applause-at-bondi-event-20261206-p61k8f.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:57, Sun 06 Dec Melbourne
-  _↳ same story: see Australia (national)_
-- [WA wonderkid blasts through 100m final](https://www.theage.com.au/sport/wa-wonderkid-blasts-through-100m-final-20261206-p61k89.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:42, Sun 06 Dec Melbourne
+- [Perth teen opens up about terrifying ordeal lost at sea](https://www.theage.com.au/national/perth-teen-opens-up-about-terrifying-ordeal-lost-at-sea-20261206-p61k8j.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:34, Sun 06 Dec Melbourne
+- [Perth Bears coach charged with drink driving](https://www.theage.com.au/sport/nrl/perth-bears-coach-charged-with-drink-driving-20261206-p61k8k.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:33, Sun 06 Dec Melbourne
+- [Bondi heroes honoured with medals](https://www.theage.com.au/national/bondi-heroes-honoured-with-medals-20261206-p61k8h.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:27, Sun 06 Dec Melbourne
+- [In his absence, hero Ahmed Al Ahmed reminds Australia he is only human](https://www.theage.com.au/national/nsw/in-his-absence-hero-ahmed-al-ahmed-reminds-australia-he-is-only-human-20261206-p61k6i.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:25, Sun 06 Dec Melbourne
+- [Rabbi who lost son-in-law in Bondi attack shares moving message](https://www.theage.com.au/national/rabbi-who-lost-son-in-law-in-bondi-attack-shares-moving-message-20261206-p61k8g.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:12, Sun 06 Dec Melbourne
 
 ## Australia (national)
 
@@ -20,42 +22,44 @@ Generated: 21:05 Melbourne - Coverage window: Sat 05 Dec 20:35 -> Sun 06 Dec 21:
 
 ## Pacific
 
-- [Napier reaches 30 degrees as heavy rain, strong winds soak South Island](https://www.rnz.co.nz/news/weather/3039155/napier-reaches-30-degrees-as-heavy-rain-strong-winds-soak-south-island) - RNZ National - 20:33, Sun 06 Dec Melbourne
+- [Napier reaches 31 degrees as heavy rain, strong winds soak South Island](https://www.rnz.co.nz/news/weather/3039155/napier-reaches-31-degrees-as-heavy-rain-strong-winds-soak-south-island) - RNZ National - 21:17, Sun 06 Dec Melbourne
 - [Man dies after being pulled from Tasman river](https://www.rnz.co.nz/news/emergencies_local/3047548/man-dies-after-being-pulled-from-tasman-river) - RNZ National - 18:58, Sun 06 Dec Melbourne
+- [Three-person IVF 'not a benign technology', expert warns](https://www.rnz.co.nz/news/health/3047561/three-person-ivf-not-a-benign-technology-expert-warns) - RNZ National - 18:58, Sun 06 Dec Melbourne
 - [Lewis Pass closed by nearby scrub fire](https://www.rnz.co.nz/news/emergencies_local/3046946/lewis-pass-closed-by-nearby-scrub-fire) - RNZ National - 18:41, Sun 06 Dec Melbourne
-- [Palmerston North becomes latest city to consider closing libraries to cut costs](https://www.rnz.co.nz/news/political/3045648/palmerston-north-becomes-latest-city-to-consider-closing-libraries-to-cut-costs) - RNZ National - 18:00, Sun 06 Dec Melbourne
 
 ## Southeast Asia
 
+- [As DepEd catches up with laptop distribution, teachers also seek AI training](https://www.rappler.com/philippines/deped-laptop-distribution-teachers-seek-artificial-intelligence-training/) - Rappler - 21:10, Sun 06 Dec Melbourne
 - [South Korean minister nominee apologises for Singapore remarks](https://www.channelnewsasia.com/east-asia/south-korea-minister-nominee-apologises-6607676) - CNA - 20:42, Sun 06 Dec Melbourne
 - [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/) - Rappler - 20:09, Sun 06 Dec Melbourne
 - [LIVE UPDATES: Impeachment trial of Vice President Sara Duterte](https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/) - Rappler - 20:06, Sun 06 Dec Melbourne
 
 ## India
 
-- [Cracks Widen In Maharashtra Opposition, Sharad Pawar's Party Skips Key Meet](https://www.ndtv.com/india-news/no-mla-from-sharad-pawars-ncp-sp-at-opposition-meet-ahead-of-assembly-session-12424835#publisher=newsstand) - NDTV - 20:58, Sun 06 Dec Melbourne
-- [Keralam Assembly: Opposition stages walkout over price rise](https://www.thehindu.com/news/national/kerala/keralam-assembly-opposition-stages-walkout-over-price-rise/article71768272.ece) - The Hindu (National) - 20:56, Sun 06 Dec Melbourne
-- [Bank of America's former India CEO Kaku Nakhate dies](https://www.thehindu.com/business/bank-of-americas-former-india-ceo-kaku-nakhate-dies/article71783438.ece) - The Hindu (National) - 20:55, Sun 06 Dec Melbourne
-- [Purnekar murder case: SIT to examine bank, crypto transactions of ex-Thane Mayor's husband](https://www.thehindu.com/news/national/maharashtra/purnekar-murder-case-sit-to-examine-bank-crypto-transactions-of-ex-thane-mayors-husband/article71783434.ece) - The Hindu (National) - 20:51, Sun 06 Dec Melbourne
+- [Pune police launch search for Karnataka BJP MLA Prabhu Chavan in Bidar murder case](https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece) - The Hindu (National) - 21:26, Sun 06 Dec Melbourne
+- [PM in Madurai LIVE: Modi’s special aircraft lands at Madurai airport](https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece) - The Hindu (National) - 21:19, Sun 06 Dec Melbourne
+- [Water release into SRBC for a week: Minister Janardhan Reddy](https://www.thehindu.com/news/national/andhra-pradesh/water-release-into-srbc-for-a-week-minister-janardhan-reddy/article71783415.ece) - The Hindu (National) - 21:18, Sun 06 Dec Melbourne
+- [School student killed after being run over by truck in Tiruvottiyur](https://www.thehindu.com/news/cities/chennai/school-student-killed-after-being-run-over-by-truck-in-tiruvottiyur/article71783463.ece) - The Hindu (National) - 21:11, Sun 06 Dec Melbourne
 
 ## Middle East
 
+- [6 Israeli lawmakers join Eisenkot’s Yashar Party, bringing it level with Netanyahu’s Likud](https://www.middleeastmonitor.com/20261206-6-israeli-lawmakers-join-eisenkots-yashar-party-bringing-it-level-with-netanyahus-likud/) - Middle East Monitor - 21:19, Sun 06 Dec Melbourne
 - [Israeli army kills Palestinian teen during West Bank raid](https://www.middleeastmonitor.com/20261206-israeli-army-kills-palestinian-teen-during-west-bank-raid/) - Middle East Monitor - 21:03, Sun 06 Dec Melbourne
+- [Hundreds rally in Berlin in solidarity with Palestine](https://www.middleeastmonitor.com/20261206-hundreds-rally-in-berlin-in-solidarity-with-palestine/) - Middle East Monitor - 20:45, Sun 06 Dec Melbourne
 - [R4 countries reaffirm support for regional mediation efforts by Pakistan, Qatar](https://www.middleeastmonitor.com/20261206-r4-countries-reaffirm-support-for-regional-mediation-efforts-by-pakistan-qatar/) - Middle East Monitor - 20:39, Sun 06 Dec Melbourne
-- [Israel’s involvement complicates efforts to resolve US-Iran nuclear dispute: Turkish foreign minister](https://www.middleeastmonitor.com/20261206-israels-involvement-complicates-efforts-to-resolve-us-iran-nuclear-dispute-turkish-foreign-minister/) - Middle East Monitor - 20:24, Sun 06 Dec Melbourne
-- [4 killed in Israeli airstrike on residential building in Gaza](https://www.middleeastmonitor.com/20261206-4-killed-in-israeli-airstrike-on-residential-building-in-gaza/) - Middle East Monitor - 19:59, Sun 06 Dec Melbourne
 
 ## Europe
 
+- [Le Pen meets Italian PM Meloni as she eyes European alliances](https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances) - Euronews - 21:33, Sun 06 Dec Melbourne
 - [Israel says it killed Hamas military chief in Gaza strike](https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) - Politico Europe - 20:51, Sun 06 Dec Melbourne
 - [Five killed and 40 injured in Russian strikes on southeastern Ukraine](https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine) - Euronews - 20:38, Sun 06 Dec Melbourne
 - [Rivers and lakes may be overlooked reservoirs of antibiotic resistance, study warns](https://www.euronews.com/2026/12/06/rivers-and-lakes-may-be-overlooked-reservoirs-of-antibiotic-resistance-study-warns) - Euronews - 19:06, Sun 06 Dec Melbourne
 
 ## Africa
 
+- [NOD TO SUPPORTERS: Promise of more tickets for Newlands Test after public outcry](https://www.dailymaverick.co.za/article/2026-12-06-promise-of-more-tickets-for-newlands-test-after-public-outcry/) - Daily Maverick - 21:45, Sun 06 Dec Melbourne
 - [2027 Politics Watch: NDI warns of shrinking political space; Plateau killings halt campaigns](https://www.premiumtimesng.com/news/headlines/930428-2027-politics-watch-ndi-warns-of-shrinking-political-space-plateau-killings-halt-campaigns.html) - Premium Times Nigeria - 20:46, Sun 06 Dec Melbourne
 - [Why court sealed Next Cash & Carry supermarket – AMAC](https://www.premiumtimesng.com/business/business-news/930420-why-court-sealed-next-cash-carry-supermarket-amac.html) - Premium Times Nigeria - 20:24, Sun 06 Dec Melbourne
-- [Senegal: 28 migrants repatriated to Dakar after pirogue tragedy](http://www.africanews.com/2026/12/06/senegal-28-migrants-repatriated-to-dakar-after-pirogue-tragedy/) - Africanews - 20:14, Sun 06 Dec Melbourne
 
 ## South America
 
@@ -70,7 +74,6 @@ Generated: 21:05 Melbourne - Coverage window: Sat 05 Dec 20:35 -> Sun 06 Dec 21:
 - [You can now trade stocks almost around the clock, 5 days a week. Not many are happy](https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it) - NPR Top Stories - 21:00, Sun 06 Dec Melbourne
 - [Fire breaks out in Chinese traffic tunnel, killing 26](https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26) - NPR Top Stories - 20:20, Sun 06 Dec Melbourne
 - [Canada's Barrick suspends Pakistan mining operations after militants kill 8](https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8) - NPR Top Stories - 19:53, Sun 06 Dec Melbourne
-  _↳ same story: see Australia (national)_
 **East Asia & Australia**
 - S&P/ASX 200: 9,161.90 (+0.44%) - closed
 - S&P/NZX 50: 14,125.04 (+0.46%) - closed
@@ -85,7 +88,7 @@ Generated: 21:05 Melbourne - Coverage window: Sat 05 Dec 20:35 -> Sun 06 Dec 21:
 - Sensex: 83,796.94 (+0.52%) - closed
 
 **Middle East**
-- Tadawul TASI: 10,201.23 (-0.22%) - still trading
+- Tadawul TASI: 10,185.84 (-0.37%) - still trading
 
 **Europe**
 - FTSE 100: 10,976.25 (+0.46%) - closed
@@ -94,7 +97,7 @@ Generated: 21:05 Melbourne - Coverage window: Sat 05 Dec 20:35 -> Sun 06 Dec 21:
 
 **Africa**
 - JSE Top 40 (Satrix 40 proxy): 10,255.00 (-0.14%) - closed
-- EGX 30: 50,824.10 (-0.17%) - still trading
+- EGX 30: 50,779.60 (-0.26%) - still trading
 
 **South America**
 - Ibovespa: 170,284.48 (-0.25%) - closed
