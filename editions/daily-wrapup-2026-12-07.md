@@ -2,19 +2,19 @@
 
 V2 pipeline (GitHub Actions) - RSS feeds + market endpoints + AI editorial layer (Gemini, when configured).
 
-Generated: 21:05 Melbourne - Coverage window: Sun 06 Dec 20:35 -> Mon 07 Dec 21:05 Melbourne
+Generated: 21:35 Melbourne - Coverage window: Sun 06 Dec 21:05 -> Mon 07 Dec 21:35 Melbourne
 
 ## Melbourne & Victoria
 
+- [Nine-year-old boy dead, 13-year-old girl critical after car plunges off cliff](https://www.theage.com.au/national/nsw/car-plunges-off-blue-mountains-cliff-trapping-occupants-20261207-p61kit.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 21:32, Mon 07 Dec Melbourne
+- [Brick wall falls on popular Sydney cafe, cars during mid-morning rush](https://www.abc.net.au/news/2026-12-07/brick-wall-collapses-on-popular-sydney-cafe/107472106) - ABC News Melbourne - 21:23, Mon 07 Dec Melbourne
 - [Lea went to a Brisbane hospital four times for help. She set her home on fire after being turned away](https://www.theage.com.au/national/queensland/lea-went-to-a-brisbane-hospital-four-times-for-help-she-set-her-home-on-fire-after-being-turned-away-20261207-p61jwt.html?ref=rss&utm_medium=rss&utm_source=rss_feed) - The Age - 20:54, Mon 07 Dec Melbourne
-- [Fortescue a step closer to building outback data centre](https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022) - ABC News Melbourne - 20:40, Mon 07 Dec Melbourne
 
 ## Australia (national)
 
 - [Australian prison deaths at 46-year high labelled a ‘national shame’ amid concerns over tough-on-crime policies](https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb) - Guardian Australia - 20:00, Mon 07 Dec Melbourne
 - [Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader](https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb) - Guardian Australia - 19:02, Mon 07 Dec Melbourne
 - [Deep cuts to home battery program could affect 430,000 Australian households, modelling shows](https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget) - Guardian Australia - 19:01, Mon 07 Dec Melbourne
-- [Child dead after car plunges over Blue Mountains cliff west of Sydney](https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney) - Guardian Australia - 19:00, Mon 07 Dec Melbourne
 - [Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order](https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb) - Guardian Australia - 18:20, Mon 07 Dec Melbourne
 
 ## Pacific
@@ -26,17 +26,16 @@ Generated: 21:05 Melbourne - Coverage window: Sun 06 Dec 20:35 -> Mon 07 Dec 21:
 
 ## Southeast Asia
 
-- [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/) - Rappler - 20:50, Mon 07 Dec Melbourne
-- [Why Sol Iglesias’ testimony matters in Duterte’s ICC trial](https://www.rappler.com/philippines/sol-iglesias-witness-matters-icc-trial-rodrigo-duterte-case/) - Rappler - 20:48, Mon 07 Dec Melbourne
-- [Senate won’t accept Jinggoy Estrada’s proposed P1-B budget amendments](https://www.rappler.com/philippines/senate-not-accept-jinggoy-estrada-proposed-2027-budget-amendments/) - Rappler - 20:40, Mon 07 Dec Melbourne
-- [Malaysia’s latest deportation of Myanmar nationals spurs rights concerns](https://www.scmp.com/week-asia/politics/article/3377145/malaysias-latest-deportation-myanmar-nationals-spurs-rights-concerns) - SCMP Asia - 20:39, Mon 07 Dec Melbourne
+- [UP forms special investigating committee to probe Basti Roque’s death](https://www.rappler.com/philippines/metro-manila/university-forms-special-investigating-committee-nico-sebastian-roque-death/) - Rappler - 21:30, Mon 07 Dec Melbourne
+- [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/) - Rappler - 21:15, Mon 07 Dec Melbourne
+- [AI data startup Datology raises $100 million at $1 billion valuation](https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691) - CNA - 21:05, Mon 07 Dec Melbourne
+- [US banks face pushback on efforts to shift liability for AI agents to consumers](https://www.channelnewsasia.com/business/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers-6615651) - CNA - 21:03, Mon 07 Dec Melbourne
 
 ## India
 
-- [Invest Telangana Global Summit: State picks 18 startups to solve Government Departments’ problems](https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-state-picks-18-startups-to-solve-government-departments-problems/article71786477.ece) - The Hindu (National) - 21:00, Mon 07 Dec Melbourne
-- [UP CM Adityanath claims he is cleaning up State’s scam ridden 'Munna Bhai' recruitment process](https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece) - The Hindu (National) - 20:55, Mon 07 Dec Melbourne
-- [Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard](https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece) - The Hindu (National) - 20:55, Mon 07 Dec Melbourne
-- [Andhra Deputy CM Pawan Kalyan asks Telangana to put Telugu interests above party on delimitation Bill](https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece) - The Hindu (National) - 20:43, Mon 07 Dec Melbourne
+- [Education Minister links delay in supply of shoes to school children in Karnataka to West Asia conflict](https://www.thehindu.com/news/national/karnataka/education-minister-links-delay-in-supply-of-shoes-to-school-children-in-karnataka-to-west-asia-conflict/article71786468.ece) - The Hindu (National) - 21:22, Mon 07 Dec Melbourne
+- [Invest Telangana Global Summit in Hyderabad LIVE: Govt unveils new policies, 51 industrial parks](https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece) - The Hindu (National) - 21:17, Mon 07 Dec Melbourne
+- [Declining public funding a challenge for universities; privatisation reduces access to education: CSD Distinguished Prof](https://www.thehindu.com/news/national/telangana/declining-public-funding-a-challenge-for-universities-privatisation-reduces-access-to-educationcsd-distinguished-prof/article71786460.ece) - The Hindu (National) - 21:15, Mon 07 Dec Melbourne
 
 ## Middle East
 
@@ -48,15 +47,16 @@ Generated: 21:05 Melbourne - Coverage window: Sun 06 Dec 20:35 -> Mon 07 Dec 21:
 
 ## Europe
 
-- [A referendum will be the 'final hurdle' for EU-Switzerland agreement, says expert](https://www.euronews.com/video/2026/12/07/a-referendum-will-be-the-final-hurdle-for-eu-switzerland-agreement-says-expert) - Euronews - 20:57, Mon 07 Dec Melbourne
-- [Cuba gets 36-tonne EU-UN medical aid shipment amid medicine shortages](https://www.euronews.com/2026/12/07/cuba-gets-36-tonne-eu-un-medical-aid-shipment-amid-medicine-shortages) - Euronews - 20:56, Mon 07 Dec Melbourne
+- [Should governments, not AI companies, decide how to deal with AI's threat to online security?](https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security) - Euronews - 21:10, Mon 07 Dec Melbourne
+- [LG Energy Solution resumes production at seven factories after cyberattack](https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack) - Euronews - 21:07, Mon 07 Dec Melbourne
+- [Toulouse mayor will snub US Ambassador Kushner during visit](https://www.politico.eu/article/france-toulouse-mayor-us-ambassador-jared-kushner-during-visit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) - Politico Europe - 21:06, Mon 07 Dec Melbourne
 
 ## Africa
 
+- [Nigeria declares end of Ebola outbreak](https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html) - Premium Times Nigeria - 21:28, Mon 07 Dec Melbourne
 - [Senegal: 28 migrants repatriated to Dakar after pirogue tragedy](http://www.africanews.com/2026/12/06/senegal-28-migrants-repatriated-to-dakar-after-pirogue-tragedy/) - Africanews - 20:43, Mon 07 Dec Melbourne
-- ['There's merit to the marble': Gambians proud of unique voting system](http://www.africanews.com/2026/12/06/theres-merit-to-the-marble-gambians-proud-of-unique-voting-system/) - Africanews - 20:40, Mon 07 Dec Melbourne
+- [2027 Politics Watch: From over 60 pending court cases to 2,363 voter cards found in Lagos](https://www.premiumtimesng.com/news/top-news/930670-2027-politics-watch-from-over-60-pending-court-cases-to-2363-voter-cards-found-in-lagos.html) - Premium Times Nigeria - 20:31, Mon 07 Dec Melbourne
 - [More migrant boats reach Canary Islands, prompting calls for Frontex deployment](http://www.africanews.com/2026/12/07/more-migrant-boats-reach-canary-islands-prompting-calls-for-frontex-deployment/) - Africanews - 20:28, Mon 07 Dec Melbourne
-- [2027: Peter Obi suspends campaign activities, gives reason](https://www.premiumtimesng.com/news/top-news/930666-2027-peter-obi-suspends-campaign-activities-gives-reason.html) - Premium Times Nigeria - 20:23, Mon 07 Dec Melbourne
 
 ## South America
 
@@ -70,7 +70,7 @@ Generated: 21:05 Melbourne - Coverage window: Sun 06 Dec 20:35 -> Mon 07 Dec 21:
 - [Inside the playbook of aggressive skincare stores, according to former employees](https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees) - NPR Top Stories - 21:00, Mon 07 Dec Melbourne
 - [A California lawmaker wants to stop AI from being used to write the state's laws](https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban) - NPR Top Stories - 21:00, Mon 07 Dec Melbourne
 **East Asia & Australia**
-- S&P/ASX 200: 9,178.00 (+0.18%) - closed
+- S&P/ASX 200: 9,181.00 (+0.21%) - closed
 - S&P/NZX 50: 14,024.27 (-0.71%) - closed
 
 **Southeast Asia**
@@ -79,20 +79,20 @@ Generated: 21:05 Melbourne - Coverage window: Sun 06 Dec 20:35 -> Mon 07 Dec 21:
 - JCI: 5,357.99 (-0.97%) - closed
 
 **India**
-- Nifty 50: 25,831.55 (+0.52%) - closed
-- Sensex: 83,796.94 (+0.00%) - closed
+- Nifty 50: 25,921.20 (+0.87%) - closed
+- Sensex: 84,199.85 (+0.48%) - closed
 
 **Middle East**
-- Tadawul TASI: 10,193.26 (+0.03%) - still trading
+- Tadawul TASI: 10,190.26 (+0.00%) - still trading
 
 **Europe**
-- FTSE 100: 10,987.18 (+0.10%) - still trading
-- DAX: 25,912.10 (-0.02%) - still trading
-- EURO STOXX 50: 6,201.01 (-0.01%) - still trading
+- FTSE 100: 10,989.76 (+0.12%) - still trading
+- DAX: 25,907.73 (-0.04%) - still trading
+- EURO STOXX 50: 6,206.67 (+0.08%) - still trading
 
 **Africa**
-- JSE Top 40 (Satrix 40 proxy): 10,285.00 (+0.29%) - still trading
-- EGX 30: 51,025.60 (+0.42%) - still trading
+- JSE Top 40 (Satrix 40 proxy): 10,284.00 (+0.28%) - still trading
+- EGX 30: 51,211.60 (+0.79%) - still trading
 
 **South America**
 - Ibovespa: 170,284.48 (-0.25%) - closed
