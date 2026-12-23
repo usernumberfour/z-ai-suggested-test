@@ -4,8 +4,9 @@
 footer and the Actions step summary, keeping 'Saved to:' as the last line).
 
 GitHub Actions runs this nightly via an evening grid of 10-minute slots
-(21:05-21:55 plus 22:05-22:55 Melbourne, DST-safe): the first slot that fires
-produces the edition, every other slot self-skips (duplicate + DST guards).
+(21:05-21:55 plus 22:05-22:55 Melbourne, DST-safe). Late scheduler deliveries
+are accepted as catch-up runs; the duplicate guard prevents multiple editions
+for the same Melbourne date.
 Reads config/feeds.yaml, fetches RSS feeds + market endpoints, optionally lets
 an LLM (Google Gemini) perform editorial selection/threading on the fetched pool,
 writes editions/daily-wrapup-YYYY-MM-DD.md, optionally delivers via Discord /
@@ -25,9 +26,9 @@ Market data tiers (per index):
   5. honest "unavailable (...)" - never faked
 
 Guards:
-  DST guard       - only produces during the 21:00-22:59 Melbourne evening
-                    window (twin cron hours handle AEDT/AEST).
   Duplicate guard - if today's edition already exists complete, skip cleanly.
+  Late delivery   - scheduled runs are accepted outside the target window because
+                    GitHub may deliver them hours late.
 """
 import html as html_mod
 import json
@@ -879,13 +880,7 @@ def main():
         cfg = yaml.safe_load(f)
 
     if not force:
-        off = round(now_melb.utcoffset().total_seconds() / 3600)  # 11 (AEDT) or 10 (AEST)
-        allowed = {21, 22}   # Melbourne evening window - constant across DST regimes
-        if now_melb.hour not in allowed:
-            log(f"SKIP DST guard: Melbourne hour {now_melb.hour:02d} not in {sorted(allowed)} "
-                f"(this is the AEST/AEDT twin cron that self-skips)")
-            return 0
-        log(f"DST guard OK: Melbourne {now_melb.strftime('%H:%M')}, offset +{off}")
+        log(f"Scheduled run accepted: Melbourne {now_melb.strftime('%Y-%m-%d %H:%M')}")
 
     os.makedirs(EDITIONS_DIR, exist_ok=True)
     fname = fname_of(now_melb)
